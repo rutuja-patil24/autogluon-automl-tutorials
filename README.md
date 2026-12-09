@@ -116,6 +116,6 @@ Open a notebook in Google Colab, choose a GPU runtime for the image, text and mu
 
 🔗 **See also:** [pycaret-automl-ml-tasks](https://github.com/rutuja-patil24/pycaret-automl-ml-tasks): low-code AutoML with PyCaret across seven ML tasks, plus Gradio apps
 
-<sub>Built as part of CMPE 255 (Data Mining) · MS Software Engineering · San José State University</sub>
+
 
 </div>
